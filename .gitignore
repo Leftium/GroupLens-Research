@@ -1,0 +1,7 @@
+*.class
+*.jar
+*.jad
+*.props
+*.sdk
+*.MF
+*.loc
